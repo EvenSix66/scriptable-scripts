@@ -38,3 +38,8 @@ Codex用量宽屏.js 用于中号组件，复用 Codex用量.js 的钥匙串凭�
 ## VPS 占用率小组件
 
 查看最近 6 小时的 CPU、内存和根分区占用曲线。[Scriptable 脚本与 Go 探针部署说明](vps-probe/README.md)。
+
+## PVE 宿主机监控与 GitHub 脚本安装器
+
+- `PVE监控宽屏.js`：中号宽屏组件（赛博朋克 × PVE 风格），展示 CPU/内存占用、主要硬件温度、磁盘用量及底部更新时间。首次运行需输入自建 `pve-metrics-api` 地址（不含任何内网地址）。
+- `GitHub脚本安装器.js`：运行后自动拉取 GitHub 仓库的 `.js` 脚本清单，点选即可一键下载或更新到 Scriptable。
