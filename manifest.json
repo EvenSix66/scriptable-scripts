@@ -1,0 +1,11 @@
+{
+  "scripts": [
+    { "name": "Codex获取凭证.js", "size": 4351 },
+    { "name": "Codex用量.js", "size": 6839 },
+    { "name": "Codex用量宽屏.js", "size": 9935 },
+    { "name": "DeepSeek余额.js", "size": 7120 },
+    { "name": "GitHub脚本安装器.js", "size": 7600 },
+    { "name": "MiniMax订阅.js", "size": 6721 },
+    { "name": "PVE监控宽屏.js", "size": 13819 }
+  ]
+}
